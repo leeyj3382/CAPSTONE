@@ -1,0 +1,107 @@
+/* :root {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #686767;
+  background-color: #f5f5f5;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+button {
+  border-radius: 5px;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #868686;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3a3a3a;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid #868686;
+  outline-offset: 2px;
+}
+
+input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #868686;
+}
+
+a {
+  color: #868686;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #3a3a3a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color: #f5f5f5;
+    background-color: #4e4e4e;
+  }
+
+  button {
+    background-color: #4a4a4a;
+  }
+
+  button:hover {
+    background-color: #666666;
+  }
+
+  input {
+    background-color: #d0cdcd;
+    border-color: #909090;
+    color: #000000;
+  }
+
+  input:focus {
+    border-color: #666666;
+  }
+
+  a {
+    color: #666666;
+  }
+
+  a:hover {
+    color: #999999;
+  }
+} */

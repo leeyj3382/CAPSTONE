@@ -1,0 +1,33 @@
+.cart-btn {
+  transition: background 0.2s, color 0.2s;
+}
+
+/* 삭제 버튼 기본/호버 */
+.cart-btn.delete-btn {
+  background: #cecece;
+  color: #fff;
+}
+.cart-btn.delete-btn:hover {
+  background: #e35e5e;
+  color: #fff;
+}
+
+/* +/- 버튼 기본/호버 */
+.cart-btn.plusminus-btn {
+  background: #9c9c9c;
+  color: #fff;
+}
+.cart-btn.plusminus-btn:hover {
+  background: #fdb369;
+  color: #fff;
+}
+
+/* 결제 버튼 기본/호버 */
+.cart-btn.checkout-btn {
+  background: #a9e0ab; /* <- 결제 버튼 기본색 커스텀: 이 부분을 수정하세요 */
+  color: #fff;
+}
+.cart-btn.checkout-btn:hover {
+  background: #7bcb47; /* <- 결제 버튼 호버 색상 커스텀: 이 부분을 수정하세요 */
+  color: #fff;
+}
