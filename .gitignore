@@ -26,3 +26,4 @@ dist-ssr
 .firebaserc
 firebase.json
 storage.rules
+src/firebase/*
